@@ -1,5 +1,9 @@
-# Tools for [Google Earth Engine](https://earthengine.google.com/) code editor
-API language: JavaScript
+# Tools for [Google Earth Engine](https://earthengine.google.com/) (code editor)
+Google Earth Engine is a web platform for satellite image processing. One way to use this platform (probably
+the most popular way) is using an online tool called *The Code Editor*, which
+let the user access the platform using a scripting language. I have develop a set of tools that may be helpful for you. Here is the documentation.
+
+*API language: JavaScript*
 
 ## HOW TO USE IT
 
