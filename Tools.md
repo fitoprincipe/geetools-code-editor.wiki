@@ -150,10 +150,10 @@ Replace an image band with another band. Arguments:
 Remove bands from an image.
 
 ### `addSuffix(suffix, bands)`
-Add a suffix to the specified bands.
+Add a suffix to the specified bands. Return a function for mapping over an `ImageCollection`
 
 ### `addPrefix(prefix, bands)`
-Add a prefix to the specified bands.
+Add a prefix to the specified bands. Return a function for mapping over an `ImageCollection`
 
 ***
 ## map
