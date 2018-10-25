@@ -164,3 +164,6 @@ Adds all images from an `ee.ImageCollection` to the Map. Argument `options`:
   * `system_id`: the name will be the id of the image (default)
 
 https://code.earthengine.google.com/b7b4f2db8faa0a9926caf5e033598a2a
+
+### `removeLayer(name)`
+Remove a layer from the Map by its name.
