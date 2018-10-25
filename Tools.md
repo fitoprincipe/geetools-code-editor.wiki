@@ -2,10 +2,10 @@
 
 This is the most important module of the package. It is divided in the following scopes:
 
-* string
-* number
-* list
-* dictionary
+* [string](#string)
+* [number](#number)
+* [list](#list)
+* [dictionary](#dictionary)
 * geometry
 * feature
 * image
@@ -71,3 +71,19 @@ var values = tools.dictionary.extractList(dict, list)
 print(values) // [1, 3]
 ```
 https://code.earthengine.google.com/e6200496f6089e6cd4eab8d7f009668a
+
+### geometry
+
+#### `maskInside(geometry)`
+Mask pixels inside a geometry. It return a function to `map` over an `ImageCollection`.
+
+``` javascript
+var i = ee.Image.random(1)
+var masked = tools.geometry.maskInside(geometry)(i)
+Map.addLayer(masked, {}, 'maskInside')
+
+// over a collection
+var col = ee.ImageCollection('collectionID')
+var masked_col = col.map(tools.geometry.maskInside(geometry))
+```
+https://code.earthengine.google.com/e9eb4aba7465abfbdbfaeb45bd404b1f
