@@ -157,3 +157,10 @@ Add a prefix to the specified bands.
 ### `addImageCollection(collection, options)`
 Adds all images from an `ee.ImageCollection` to the Map. Argument `options`:
 
+* `vis`: visualization parameters (for all images)
+* `active`: `true` make layers to be active when added. Defaults to `false` for speed reasons
+* `label`: name for layers. It can be a property name, or one of:
+  * `system_date`: the name will be the date of the image
+  * `system_id`: the name will be the id of the image (default)
+
+https://code.earthengine.google.com/b7b4f2db8faa0a9926caf5e033598a2a
