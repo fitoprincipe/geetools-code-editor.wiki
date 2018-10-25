@@ -27,5 +27,4 @@ var tools = require('users/fitoprincipe/geetools:tools');
 - [`cloud_masks`](https://github.com/fitoprincipe/geetools-code-editor/wiki/Cloud-Masks)
 - `decision_tree`
 - `indexes`
-- `list_algorithms`
 - `tools`
