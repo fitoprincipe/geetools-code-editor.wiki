@@ -74,6 +74,7 @@ print(values) // [1, 3]
 ```
 https://code.earthengine.google.com/e6200496f6089e6cd4eab8d7f009668a
 
+***
 ### geometry
 
 #### `maskInside(geometry)`
@@ -101,6 +102,7 @@ with none, one or more of the following:
 
 https://code.earthengine.google.com/87c00a8b9796d601553051c84652694f
 
+***
 ### feature
 
 #### `gets(feature, properties)`
@@ -130,4 +132,28 @@ var areas = tools.feature.aggregate(options)(a)
 print(areas)
 ```
 https://code.earthengine.google.com/33430b4d9cc8b740233a2c21509c8cb2
+
+***
+#### image
+
+### `getValue(image, point, scale)`
+Get image band's values from point at certain scale. Return a `ee.Dictionary`
+
+### `replaceBand(image, replace_band, add_band)`
+Replace an image band with another band. Arguments:
+
+* `replace_band`: the name of the band to replace (str)
+* `add_band`: the band that will replace the `replace_band` (one band `ee.Image`)
+
+### `addSuffix(suffix, bands)`
+Add a suffix to the specified bands.
+
+### `addPrefix(prefix, bands)`
+Add a prefix to the specified bands.
+
+***
+#### map
+
+### `addImageCollection(collection, options)`
+Adds all images from an `ee.ImageCollection` to the Map. Argument `options`:
 
