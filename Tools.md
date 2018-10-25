@@ -106,8 +106,8 @@ https://code.earthengine.google.com/87c00a8b9796d601553051c84652694f
 ### `gets(feature, properties)`
 Similar to `ee.Feature.get` but can retrieve many properties at once and return them as a list
 
-### `aggregate(options)`
-**Intra** aggregation of properties with a reducer. It returns a function to map over a `FeatureCollection`
+### `reduce(options)`
+Reduce properties with a reducer. It returns a function to map over a `FeatureCollection`
 
 Argument `options`:
 
@@ -126,10 +126,10 @@ var options = {
   properties: ['forest_area', 'desert_area'],
   name: 'areas'
 }
-var areas = tools.feature.aggregate(options)(a)
+var areas = tools.feature.reduce(options)(a)
 print(areas)
 ```
-https://code.earthengine.google.com/33430b4d9cc8b740233a2c21509c8cb2
+https://code.earthengine.google.com/5df3d3f037f8ea5a9a176f84a6f3121d
 
 ***
 ## image
