@@ -1,4 +1,3 @@
-# Batch
 This module holds batch processes. It's divided in scopes. At the moment there is only one:
 
 * [Download](#download)
