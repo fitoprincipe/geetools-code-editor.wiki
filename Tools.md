@@ -1,5 +1,3 @@
-## `tools` module
-
 This is the most important module of the package. It is divided in the following scopes:
 
 * [string](#string)
@@ -19,9 +17,9 @@ var tools = require('users/fitoprincipe/geetools:tools');
 
 ***
 
-### string
+## string
 
-#### `format(string)`
+### `format(string)`
 Format a string using curly brackets.
 
 ``` javascript
@@ -32,18 +30,18 @@ print('Formatted string', formatted)
 https://code.earthengine.google.com/f827a5c9d39252fb8895bef5eede52c1
 
 ***
-### number
-## 
-#### `random(start, end, type)`
+## number
+ 
+### `random(start, end, type)`
 Make a random number from `start` to `end`. Argument `type` can be `float` or `int`
 
-#### `trimDecimals(places)`
+### `trimDecimals(places)`
 Trim decimals from a float number n `places`
 
 ***
-### list
+## list
 
-#### `sequence(start, end, step)`
+### `sequence(start, end, step)`
 Make a sequence from `start` to `end` each `step`. Similar to `ee.List.sequence` but with the difference that
 the remaining last is included.
 
@@ -54,16 +52,16 @@ var ee_seq = ee.List.sequence(0, 21, 2)
 print(ee_seq) // [0,2,4,6,8,10,12,14,16,18,20]
 ```
 
-#### `removeDuplicates(list)`
+### `removeDuplicates(list)`
 Remove duplicated items
 
-#### `intersection(list1, list2)`
+### `intersection(list1, list2)`
 Return the intesection between `list1` and `list2`
 
 ***
-### dictionary
+## dictionary
 
-#### `extractList(dictionary, list)`
+### `extractList(dictionary, list)`
 Extract values from a dictionary that match keys from the given list
 
 ``` javascript
@@ -75,9 +73,9 @@ print(values) // [1, 3]
 https://code.earthengine.google.com/e6200496f6089e6cd4eab8d7f009668a
 
 ***
-### geometry
+## geometry
 
-#### `maskInside(geometry)`
+### `maskInside(geometry)`
 Mask pixels inside a geometry. It return a function to `map` over an `ImageCollection`.
 
 ``` javascript
@@ -91,7 +89,7 @@ var masked_col = col.map(tools.geometry.maskInside(geometry))
 ```
 https://code.earthengine.google.com/e9eb4aba7465abfbdbfaeb45bd404b1f
 
-#### `paint(geometry, options)`
+### `paint(geometry, options)`
 Paints geometries. Similar to `ee.Image.paint` but with some differences. Argument `options` must be an object
 with none, one or more of the following:
 
@@ -103,12 +101,12 @@ with none, one or more of the following:
 https://code.earthengine.google.com/87c00a8b9796d601553051c84652694f
 
 ***
-### feature
+## feature
 
-#### `gets(feature, properties)`
+### `gets(feature, properties)`
 Similar to `ee.Feature.get` but can retrieve many properties at once and return them as a list
 
-#### `aggregate(options)`
+### `aggregate(options)`
 **Intra** aggregation of properties with a reducer. It returns a function to map over a `FeatureCollection`
 
 Argument `options`:
@@ -134,7 +132,7 @@ print(areas)
 https://code.earthengine.google.com/33430b4d9cc8b740233a2c21509c8cb2
 
 ***
-#### image
+## image
 
 ### `getValue(image, point, scale)`
 Get image band's values from point at certain scale. Return a `ee.Dictionary`
@@ -152,7 +150,7 @@ Add a suffix to the specified bands.
 Add a prefix to the specified bands.
 
 ***
-#### map
+## map
 
 ### `addImageCollection(collection, options)`
 Adds all images from an `ee.ImageCollection` to the Map. Argument `options`:
