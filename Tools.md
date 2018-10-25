@@ -6,14 +6,16 @@ This is the most important module of the package. It is divided in the following
 * [number](#number)
 * [list](#list)
 * [dictionary](#dictionary)
-* geometry
-* feature
-* image
-* map
+* [geometry](#geometry)
+* [feature](#feature)
+* [image](#image)
+* [map](#map)
 
 **NOTE**: In all examples it's assumed that the module is imported at first:
 
-`var tools = require('users/fitoprincipe/geetools:tools');`
+``` javascript
+var tools = require('users/fitoprincipe/geetools:tools');
+```
 
 ***
 
@@ -87,3 +89,14 @@ var col = ee.ImageCollection('collectionID')
 var masked_col = col.map(tools.geometry.maskInside(geometry))
 ```
 https://code.earthengine.google.com/e9eb4aba7465abfbdbfaeb45bd404b1f
+
+#### `paint(geometry, options)`
+Paints geometries. Similar to `ee.Image.paint` but with some differences. Argument `options` must be an object
+with none, one or more of the following:
+
+* `fillColor`
+* `borderColor`
+* `border` (border's thickness)
+* `idFld` (field that contains a **numeric** property)
+
+https://code.earthengine.google.com/87c00a8b9796d601553051c84652694f
