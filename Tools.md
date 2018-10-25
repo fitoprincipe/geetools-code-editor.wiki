@@ -15,6 +15,8 @@ This is the most important module of the package. It is divided in the following
 
 `var tools = require('users/fitoprincipe/geetools:tools');`
 
+***
+
 ### string
 
 #### `format(string)`
@@ -27,14 +29,16 @@ print('Formatted string', formatted)
 ```
 https://code.earthengine.google.com/f827a5c9d39252fb8895bef5eede52c1
 
+***
 ### number
-
+## 
 #### `random(start, end, type)`
 Make a random number from `start` to `end`. Argument `type` can be `float` or `int`
 
 #### `trimDecimals(places)`
 Trim decimals from a float number n `places`
 
+***
 ### list
 
 #### `sequence(start, end, step)`
@@ -54,6 +58,7 @@ Remove duplicated items
 #### `intersection(list1, list2)`
 Return the intesection between `list1` and `list2`
 
+***
 ### dictionary
 
 #### `extractList(dictionary, list)`
