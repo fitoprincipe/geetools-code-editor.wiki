@@ -100,3 +100,34 @@ with none, one or more of the following:
 * `idFld` (field that contains a **numeric** property)
 
 https://code.earthengine.google.com/87c00a8b9796d601553051c84652694f
+
+### feature
+
+#### `gets(feature, properties)`
+Similar to `ee.Feature.get` but can retrieve many properties at once and return them as a list
+
+#### `aggregate(options)`
+**Intra** aggregation of properties with a reducer. It returns a function to map over a `FeatureCollection`
+
+Argument `options`:
+
+* `reducer`: defaults to `mean`
+* `properties`: properties to aggregate with `reducer`. Defaults to all properties
+* `name`: name for the resulting property. Defaults to `reduction`
+
+``` javascript
+var a = ee.Feature(null, {
+  "forest_area": 100,
+  "desert_area": 50,
+  "something_else": 1000
+})
+var options = {
+  reducer: 'sum',
+  properties: ['forest_area', 'desert_area'],
+  name: 'areas'
+}
+var areas = tools.feature.aggregate(options)(a)
+print(areas)
+```
+https://code.earthengine.google.com/33430b4d9cc8b740233a2c21509c8cb2
+
