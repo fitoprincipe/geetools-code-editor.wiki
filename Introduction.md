@@ -1,4 +1,6 @@
-# Tools for [Google Earth Engine](https://earthengine.google.com/) (code editor)
+# geetools ver. 0.1.0
+
+## Tools for [Google Earth Engine](https://earthengine.google.com/) (code editor)
 Google Earth Engine is a web platform for satellite image processing. One way to use this platform (probably
 the most popular way) is using an online tool called *The Code Editor*, which
 let the user access the platform using a scripting language. I have develop a set of tools that may be helpful for you. Here is the documentation.
