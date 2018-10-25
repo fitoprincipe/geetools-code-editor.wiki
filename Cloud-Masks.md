@@ -1,4 +1,3 @@
-# Cloud Masks
 Applying masks for clouds, shadows and snow is a very common process. This module provides some funtions to do it directly.
 
 #### Import module
