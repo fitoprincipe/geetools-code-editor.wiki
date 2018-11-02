@@ -8,6 +8,7 @@ This is the most important module of the package. It is divided in the following
 * [feature](https://github.com/fitoprincipe/geetools-code-editor/wiki/feature)
 * [image](https://github.com/fitoprincipe/geetools-code-editor/wiki/image)
 * [map](https://github.com/fitoprincipe/geetools-code-editor/wiki/map)
+* [featureCollection](https://github.com/fitoprincipe/geetools-code-editor/wiki/featureCollection)
 
 **NOTE**: In all examples it's assumed that the module is imported at first:
 
