@@ -11,3 +11,4 @@
     * [feature](https://github.com/fitoprincipe/geetools-code-editor/wiki/feature)
     * [image](https://github.com/fitoprincipe/geetools-code-editor/wiki/image)
     * [map](https://github.com/fitoprincipe/geetools-code-editor/wiki/map)
+    * [featureCollection](https://github.com/fitoprincipe/geetools-code-editor/wiki/featureCollection)
