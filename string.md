@@ -1,6 +1,6 @@
 ## string
 
-### `format(string)`
+### `format(string, dict)`
 Format a string using curly brackets.
 
 ``` javascript
