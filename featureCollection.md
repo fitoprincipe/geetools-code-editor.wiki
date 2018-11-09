@@ -14,6 +14,6 @@ ft = ft.limit(10)
 
 var names = tools.featureCollection.propertyValues(ft, property)
 print(names)
-
+// Return [Brazil, St Helena, Cabo Verde, Portugal,...] 
 ```
 https://code.earthengine.google.com/bbddbca42fd8e813dff3799633c76a3a
