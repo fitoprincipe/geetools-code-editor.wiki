@@ -17,3 +17,10 @@ print(names)
 // Return [Brazil, St Helena, Cabo Verde, Portugal,...] 
 ```
 https://code.earthengine.google.com/bbddbca42fd8e813dff3799633c76a3a
+
+## `toDictionary(collection, options)`
+Extracts properties from all features in a FeatureCollection. Options are:
+* `properties`: a list of the properties to extract
+* `idField`: the property that will be the resulting dictionary key. Be aware that if this id repeats, in the resulting dictionary will be only one.
+
+https://code.earthengine.google.com/bd25d1e5ce0c16548e0fa90cec49d52f
