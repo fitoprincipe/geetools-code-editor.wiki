@@ -18,7 +18,7 @@ print(names)
 ```
 https://code.earthengine.google.com/bbddbca42fd8e813dff3799633c76a3a
 
-## `toDictionary(collection, options)`
+### `toDictionary(collection, options)`
 Extracts properties from all features in a FeatureCollection. Options are:
 * `properties`: a list of the properties to extract
 * `idField`: the property that will be the resulting dictionary key. Be aware that if this id repeats, in the resulting dictionary will be only one.
