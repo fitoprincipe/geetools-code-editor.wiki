@@ -1,6 +1,6 @@
 ## featureCollection
 
-### `propertyValue(collection, property)`
+### `propertyValues(collection, property)`
 Get all existing values for the given property. Values in the resulting list do not repeat.
 
 ``` javascript
