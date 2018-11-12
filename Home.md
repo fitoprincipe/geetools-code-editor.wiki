@@ -30,6 +30,7 @@ var tools = require('users/fitoprincipe/geetools:tools');
 * [Indexes](https://github.com/fitoprincipe/geetools-code-editor/wiki/Indexes)
 * [Tools](https://github.com/fitoprincipe/geetools-code-editor/wiki/Tools)
 * [Batch](https://github.com/fitoprincipe/geetools-code-editor/wiki/Batch)
+* [Widgets](https://github.com/fitoprincipe/geetools-code-editor/wiki/Widgets)
 
 You can suggest new functions or report bugs in the [Issue Tracker](https://github.com/fitoprincipe/geetools-code-editor/issues).
 
