@@ -11,8 +11,14 @@ Adds all images from an `ee.ImageCollection` to the Map. Argument `options`:
 
 https://code.earthengine.google.com/b7b4f2db8faa0a9926caf5e033598a2a
 
-### `removeLayer(name, map)`
+### `removeLayerByName(name, map)`
 Remove a layer from a map by its name. If argument `map` is not passed, it will use the default `Map`
+
+### `removeAllLayersByName(name, map)`
+Remove all layers from a map that match the given name. If argument `map` is not passed, it will use the default `Map`
+
+### `removeLayer(layer, map)`
+Remove a layer (`ui.Map.Layer`) from a map. If argument `map` is not passed, it will use the default `Map`
 
 ### `getLayer(name, map)`
 Get a layer by its name. Return the layer (not the `eeObject`).
