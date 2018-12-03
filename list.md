@@ -17,5 +17,21 @@ Remove duplicated items
 ### `intersection(list1, list2)`
 Return the intesection between `list1` and `list2`
 
+``` javascript
+var tools = require('users/fitoprincipe/geetools:tools');
+var list1 = ee.List([1, 2, 3, 4, 5])
+var list2 = ee.List([2, 4, 6, 8])
+var intersection = tools.list.intersection(list1, list2)
+print(intersection)  // [2, 4]
+```
+
 ### `difference(list1, list2)`
 Return the difference between `list1` and `list2`. It's the opposite to `tools.list.intersection`
+
+``` javascript
+var tools = require('users/fitoprincipe/geetools:tools');
+var list1 = ee.List([1, 2, 3, 4, 5])
+var list2 = ee.List([2, 4, 6, 8])
+var difference = tools.list.difference(list1, list2)
+print(difference)  // [1, 3, 5, 6, 8]
+```
