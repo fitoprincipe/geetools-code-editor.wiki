@@ -35,12 +35,14 @@ Methods:
 var panel = new ClosePanel()
 Map.add(panel.build())
 ```
+- **onClose(callback)**: registers a callback that's fired when the panel is closed. The argument for the callback is the ClosePanel widget
 
 example: https://code.earthengine.google.com/07d13af7a46f0c9ca8d908b3cbab068c
 
 ### `DrawingPanel(options)`
 Sometimes you need to access new drawn geometries to do some process within an app, but you cannot [access the geometries scope](https://groups.google.com/forum/#!topic/google-earth-engine-developers/32sknQJJArI).
-Options are:
+
+Options:
 - **width**: panel width
 - **height**: panel height
 - **border**: panel border (example: '1px solid black')
@@ -51,5 +53,14 @@ Options are:
 - **map_callback**: if the map has already a callback for onClick, must be provided here to recover it
 - **map_callback_id**: if the map has already a callback for onClick, must be provided its ID here to recover it
 - **title**: a title for the panel
+
+Methods:
+- **start()**: starts the drawing
+- **stop()**: stops the drawing
+- **addTo(widget)**: adds the panel to the parsed widget
+- **insertTo(widget, position)**: inserts the panel to the parsed widget in the parsed position
+- **build()**: builds the widget. If you need to add the widget without using `addTo` or `insertTo`, use this method to get the actual panel. See 
+- **onStart(callback)**: registers a callback that's fired when the drawing starts. The argument for the callback is the DrawingPanel widget
+- **onStop(callback)**: registers a callback that's fired when the drawing stops. The argument for the callback is first the DrawingPanel widget and second the actual drawing (geometry).
 
 example: https://code.earthengine.google.com/eea12e7b2bdcc153ec6420d3cc893b98
