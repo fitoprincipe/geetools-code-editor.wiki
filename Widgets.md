@@ -59,7 +59,7 @@ Methods:
 - **stop()**: stops the drawing
 - **addTo(widget)**: adds the panel to the parsed widget
 - **insertTo(widget, position)**: inserts the panel to the parsed widget in the parsed position
-- **build()**: builds the widget. If you need to add the widget without using `addTo` or `insertTo`, use this method to get the actual panel. See 
+- **build()**: builds the widget. If you need to add the widget without using `addTo` or `insertTo`, use this method to get the actual panel. See [ClosePanel options](https://github.com/fitoprincipe/geetools-code-editor/wiki/Widgets#closepaneloptions)
 - **onStart(callback)**: registers a callback that's fired when the drawing starts. The argument for the callback is the DrawingPanel widget
 - **onStop(callback)**: registers a callback that's fired when the drawing stops. The argument for the callback is first the DrawingPanel widget and second the actual drawing (geometry).
 
