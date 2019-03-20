@@ -15,4 +15,5 @@
 * [Widgets](https://github.com/fitoprincipe/geetools-code-editor/wiki/Widgets)
     * [ClosePanel](https://github.com/fitoprincipe/geetools-code-editor/wiki/ClosePanel)
     * [DrawingPanel](https://github.com/fitoprincipe/geetools-code-editor/wiki/DrawingPanel)
+    * [CheckSelect](https://github.com/fitoprincipe/geetools-code-editor/wiki/CheckSelect)
 * [Composite](https://github.com/fitoprincipe/geetools-code-editor/wiki/Composite)
