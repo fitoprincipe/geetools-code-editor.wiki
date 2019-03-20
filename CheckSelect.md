@@ -10,6 +10,7 @@ Options:
 Methods:
 - **addTo(widget)**: adds the panel to the parsed widget
 - **insertTo(widget, position)**: inserts the panel to the parsed widget in the parsed position
+- **getLabel()**: gets the selected label. To get the selected value use: `CheckSelect.select.getValue()`
 - **close()**: closes the panel
 - **onSelect(callback)**: registers a callback that's fired when the Select widget changes. The arguments for the callback are: (select_value, check_value, select_widget, checkbox_widget, CheckSelect_widget)
 - **onCheck(callback)**: registers a callback that's fired when the Checkbox widget changes. The arguments for the callback are: (check_value, select_value, checkbox_widget, select_widget, CheckSelect_widget)
