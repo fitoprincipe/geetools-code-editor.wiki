@@ -20,12 +20,6 @@ Methods:
 - **addTo(widget)**: adds the panel to the parsed widget
 - **insertTo(widget, position)**: inserts the panel to the parsed widget in the parsed position
 - **close()**: closes the panel
-- **build()**: builds the widget. If you need to add the widget without using `addTo` or `insertTo`, use this method to get the actual panel. For example:
-
-``` javascript
-var panel = new ClosePanel()
-Map.add(panel.build())
-```
 - **onClose(callback)**: registers a callback that's fired when the panel is closed. The argument for the callback is the ClosePanel widget
 
 example: https://code.earthengine.google.com/07d13af7a46f0c9ca8d908b3cbab068c
