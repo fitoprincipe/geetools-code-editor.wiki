@@ -13,4 +13,5 @@
     * [map](https://github.com/fitoprincipe/geetools-code-editor/wiki/map)
     * [featureCollection](https://github.com/fitoprincipe/geetools-code-editor/wiki/featureCollection)
 * [Widgets](https://github.com/fitoprincipe/geetools-code-editor/wiki/Widgets)
+    * [ClosePanel](https://github.com/fitoprincipe/geetools-code-editor/wiki/ClosePanel)
 * [Composite](https://github.com/fitoprincipe/geetools-code-editor/wiki/Composite)
