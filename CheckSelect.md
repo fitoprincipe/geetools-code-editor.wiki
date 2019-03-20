@@ -14,4 +14,4 @@ Methods:
 - **onSelect(callback)**: registers a callback that's fired when the Select widget changes. The arguments for the callback are: (select_value, check_value, select_widget, checkbox_widget)
 - **onCheck(callback)**: registers a callback that's fired when the Checkbox widget changes. The arguments for the callback are: (check_value, select_value, checkbox_widget, select_widget)
 
-example: https://code.earthengine.google.com/b97d653e8692e125b7256f8bb541790a
+example: https://code.earthengine.google.com/76cb2e0dd84590ca328801c8622e9d56
