@@ -1,5 +1,5 @@
 # Welcome to geetools documentation
-*ver. 0.1.0*
+*ver. 0.2.0*
 
 ## Tools for [Google Earth Engine](https://earthengine.google.com/) (code editor)
 Google Earth Engine is a web platform for satellite image processing. One way to use this platform (probably
