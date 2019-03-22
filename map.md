@@ -12,19 +12,19 @@ Adds all images from an `ee.ImageCollection` to the Map. Argument `options`:
 https://code.earthengine.google.com/b7b4f2db8faa0a9926caf5e033598a2a
 
 ### `removeLayerByName(name, map)`
-Remove a layer from a map by its name. If argument `map` is not passed, it will use the default `Map`
-
-### `removeAllLayersByName(name, map)`
-Remove all layers from a map that match the given name. If argument `map` is not passed, it will use the default `Map`
+Remove a layer from a map by its name. If argument `map` is not passed, it will use the default `Map`. If the name is duplicated it will be removed in all instances. Returns a list with the indexes of the replaced layers.
 
 ### `removeLayer(layer, map)`
-Remove a layer (`ui.Map.Layer`) from a map. If argument `map` is not passed, it will use the default `Map`. Returns the index of the removed layer.
+Remove a layer (`ui.Map.Layer`) from a map. If argument `map` is not passed, it will use the default `Map`. Returns a list with the indexes of the replaced layers.
+
+### `removeObject(eeobject, map)`
+Remove an Earth Engine object (`ee.Image`, `ee.Geometry`, etc) from the map. If argument `map` is not passed, it will use the default `Map`. Returns a list with the indexes of the replaced layers.
 
 ### `replaceLayer(layer, newlayer, map)`
-Replace a layer (`ui.Map.Layer`) for `newlayer` in the map. If argument `map` is not passed, it will use the default `Map`. Returns the index of the replaced layer.
+Replace a layer (`ui.Map.Layer`) for `newlayer` in the map. If argument `map` is not passed, it will use the default `Map`. Returns a list with the indexes of the replaced layers.
 
 ### `getLayer(name, map)`
-Get a layer by its name. Return the layer (not the `eeObject`).
+Get a layer by its name. Return the layer (not the `eeObject`)
 
 ``` javascript
 var image = ee.Image(0) // test image
