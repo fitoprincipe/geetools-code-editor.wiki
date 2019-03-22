@@ -18,7 +18,7 @@ Remove a layer from a map by its name. If argument `map` is not passed, it will 
 Remove all layers from a map that match the given name. If argument `map` is not passed, it will use the default `Map`
 
 ### `removeLayer(layer, map)`
-Remove a layer (`ui.Map.Layer`) from a map. If argument `map` is not passed, it will use the default `Map`
+Remove a layer (`ui.Map.Layer`) from a map. If argument `map` is not passed, it will use the default `Map`. Returns the index of the removed layer.
 
 ### `replaceLayer(layer, newlayer, map)`
 Replace a layer (`ui.Map.Layer`) for `newlayer` in the map. If argument `map` is not passed, it will use the default `Map`
