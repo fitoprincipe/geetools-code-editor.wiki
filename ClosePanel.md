@@ -21,5 +21,6 @@ Methods:
 - **insertTo(widget, position)**: inserts the panel to the parsed widget in the parsed position
 - **close()**: closes the panel
 - **onClose(callback)**: registers a callback that's fired when the panel is closed. The argument for the callback is the ClosePanel widget
+- all **ui.Panel** methods (apply to the inner panel)
 
 example: https://code.earthengine.google.com/07d13af7a46f0c9ca8d908b3cbab068c
