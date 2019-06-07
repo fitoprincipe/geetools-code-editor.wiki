@@ -23,4 +23,4 @@ Methods:
 - **onClose(callback)**: registers a callback that's fired when the panel is closed. The argument for the callback is the ClosePanel widget
 - all **ui.Panel** methods (apply to the inner panel)
 
-example: https://code.earthengine.google.com/07d13af7a46f0c9ca8d908b3cbab068c
+example: https://code.earthengine.google.com/065529a65dd0699611e8491515e67f5b
