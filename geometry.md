@@ -10,7 +10,7 @@ Map.addLayer(masked, {}, 'maskInside')
 
 // over a collection
 var col = ee.ImageCollection('collectionID')
-var masked_col = col.map(tools.geometry.maskInside(geometry))
+var masked_col = col.map(function(i) {return tools.geometry.maskInside(i, geometry)})
 ```
 https://code.earthengine.google.com/ea3f52d103f985dc2b65ecb213cabd5a
 
