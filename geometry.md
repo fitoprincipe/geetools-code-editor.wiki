@@ -12,7 +12,7 @@ Map.addLayer(masked, {}, 'maskInside')
 var col = ee.ImageCollection('collectionID')
 var masked_col = col.map(tools.geometry.maskInside(geometry))
 ```
-https://code.earthengine.google.com/e9eb4aba7465abfbdbfaeb45bd404b1f
+https://code.earthengine.google.com/ea3f52d103f985dc2b65ecb213cabd5a
 
 ### `paint(geometry, options)`
 Paints geometries. Similar to `ee.Image.paint` but with some differences. Argument `options` must be an object
