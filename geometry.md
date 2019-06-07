@@ -1,11 +1,11 @@
 ## geometry
 
-### `maskInside(geometry)`
+### `maskInside(image, geometry)`
 Mask pixels inside a geometry. It return a function to `map` over an `ImageCollection`.
 
 ``` javascript
 var i = ee.Image.random(1)
-var masked = tools.geometry.maskInside(geometry)(i)
+var masked = tools.geometry.maskInside(i, geometry)
 Map.addLayer(masked, {}, 'maskInside')
 
 // over a collection
