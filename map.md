@@ -36,4 +36,5 @@ var layer_object = layer.getEeObject() // the image
 var layer_name = layer.getName()
 var layer_vis = layer.getVisParams()
 // etc..
-``` 
+```
+https://code.earthengine.google.com/024ee27e25be6439e3f0b81d674019f4
