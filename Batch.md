@@ -27,7 +27,10 @@ Download every image of an `ee.ImageCollection` to Google Drive.
 
 Argument `options`:
 
-* `name`: If specified, every image will have it as a prefix (example: name_image_1, name_image_2, etc)
+* `name`: a name pattern to name each image. Keywords between brackets will be replaced. You can use all image properties and two special keywords:
+  * {id}: the image id
+  * {system_date}: the date of the image
+* `dateFormat`: the date format to use for {system_date}, defaults to `yyyy-MM-dd`
 * `scale`
 * `maxPixels`
 * `region`: if this argument is not defined or null it will try to use each image footprint
