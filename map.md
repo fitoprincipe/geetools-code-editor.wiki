@@ -6,10 +6,9 @@ Adds all images from an `ee.ImageCollection` to the Map. Argument `options`:
 * `visParams`: visualization parameters (for all images)
 * `active`: `true` make layers to be active when added. Defaults to `false` for speed reasons
 * `namePattern`: a name pattern. See: [image.makeName](https://github.com/fitoprincipe/geetools-code-editor/wiki/image#makenameimage-pattern-properties-datepattern)
-* `properties`: a list of properties used in `namePattern`
 * `datePattern`: the pattern for dates
 
-https://code.earthengine.google.com/dc0504810a77c87d4be2acd232ed36f9
+https://code.earthengine.google.com/0d85e1d715c8ea66a3dad3d8a94ba19f
 
 ### `removeLayerByName(name, map)`
 Remove a layer from a map by its name. If argument `map` is not passed, it will use the default `Map`. If the name is duplicated it will be removed in all instances. Returns a list with the indexes of the replaced layers.
