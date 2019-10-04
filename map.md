@@ -5,7 +5,7 @@ Adds all images from an `ee.ImageCollection` to the Map. Argument `options`:
 
 * `visParams`: visualization parameters (for all images)
 * `active`: `true` make layers to be active when added. Defaults to `false` for speed reasons
-* `namePattern`: a name pattern. See: 
+* `namePattern`: a name pattern. See: https://github.com/fitoprincipe/geetools-code-editor/wiki/image#makenameimage-pattern-properties-datepattern
 * `properties`: a list of properties used in `namePattern`
 * `datePattern`: the pattern for dates
 
