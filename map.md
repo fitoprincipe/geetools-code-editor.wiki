@@ -3,13 +3,13 @@
 ### `addImageCollection(collection, options)`
 Adds all images from an `ee.ImageCollection` to the Map. Argument `options`:
 
-* `vis`: visualization parameters (for all images)
+* `visParams`: visualization parameters (for all images)
 * `active`: `true` make layers to be active when added. Defaults to `false` for speed reasons
-* `label`: name for layers. It can be a property name, or one of:
-  * `system_date`: the name will be the date of the image
-  * `system_id`: the name will be the id of the image (default)
+* `namePattern`: a name pattern. See: 
+* `properties`: a list of properties used in `namePattern`
+* `datePattern`: the pattern for dates
 
-https://code.earthengine.google.com/b7b4f2db8faa0a9926caf5e033598a2a
+https://code.earthengine.google.com/dc0504810a77c87d4be2acd232ed36f9
 
 ### `removeLayerByName(name, map)`
 Remove a layer from a map by its name. If argument `map` is not passed, it will use the default `Map`. If the name is duplicated it will be removed in all instances. Returns a list with the indexes of the replaced layers.
