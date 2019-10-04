@@ -18,7 +18,7 @@ Add a suffix to the specified bands. Return a function for mapping over an `Imag
 ### `addPrefix(prefix, bands)`
 Add a prefix to the specified bands. Return a function for mapping over an `ImageCollection`
 
-### `makeName(image, pattern, properties, datePattern)`
+### `makeName(image, pattern, datePattern)`
 Make a name with the given pattern. The pattern must contain the properties to replace between curly braces. 
 
 #### Parameters
@@ -27,7 +27,6 @@ Make a name with the given pattern. The pattern must contain the properties to r
     There are 2 special words:
     * `system_date`: replace with the date of the image formatted with `datePattern`
     * `id` or `ID`: the image id. If None, it'll be replaced with 'id'
-* `properties`: a list containing the properties used in `pattern`
 * `datePattern`: a pattern for dates. Defaults to `yyyyMMdd`
 
 Pattern example (supposing each image has a property called `city`): 'image from {city} on {system_date}'
